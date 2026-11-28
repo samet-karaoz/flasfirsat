@@ -147,8 +147,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/xiaomi_outdoor_30_w_4fdbd3a7.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "Stok Tükendi",
     "date_added": "27.11.2026 16:06"
   },
   {
@@ -527,8 +527,8 @@
     "coupon_info": "",
     "category": "gaming",
     "image_url": "assets/products/logitech_m170_kablosuz_mo_75690f93.webp",
-    "is_expired": true,
-    "expired_reason": "İndirim Bitti",
+    "is_expired": false,
+    "expired_reason": "",
     "date_added": "23.11.2026 11:07"
   },
   {
@@ -1021,8 +1021,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/steelseries_arctis_nova_1_ed2f8264.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "Stok Tükendi",
     "date_added": "18.11.2026 18:08"
   },
   {
@@ -1059,8 +1059,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/ewec_steelseries_arctis_1_91bc5c0a.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "İndirim Bitti",
     "date_added": "18.11.2026 15:07"
   },
   {

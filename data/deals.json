@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal_1795896404_100",
+    "deal_code": "#271",
+    "title": "PUMA Erkek spor ayakkabısı",
+    "old_price": "",
+    "new_price": "2.142,00 TL",
+    "discount_pct": "🔥 #1 ÇOK SATAN",
+    "store_name": "Amazon TR",
+    "store_url": "https://www.amazon.com.tr/dp/B00Y6OPO3Y?tag=flasfirsat04-21",
+    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
+    "net_cost": "",
+    "installment": "Peşin Fiyatına 3 Taksit x 714 TL",
+    "coupon_info": "",
+    "category": "general",
+    "image_url": "assets/products/puma_erkek_spor_ayakkab_s_5ff57f92.webp",
+    "is_expired": false,
+    "expired_reason": "",
+    "date_added": "28.11.2026 20:06"
+  },
+  {
     "id": "deal_1795889118_100",
     "deal_code": "#270",
     "title": "Sony DualSense Cosmic Red",
@@ -1879,24 +1898,5 @@
     "is_expired": false,
     "expired_reason": "",
     "date_added": "10.11.2026 15:38"
-  },
-  {
-    "id": "deal_1794312402_62",
-    "deal_code": "#170",
-    "title": "JBL Tune 520BT Multi Connect",
-    "old_price": "2.289 TL",
-    "new_price": "1.624,92 TL",
-    "discount_pct": "-29%",
-    "store_name": "Amazon TR",
-    "store_url": "https://www.amazon.com.tr/dp/B0BYWMLVG1?tag=flasfirsat04-21",
-    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
-    "net_cost": "",
-    "installment": "Peşin Fiyatına 3 Taksit x 541 TL",
-    "coupon_info": "",
-    "category": "general",
-    "image_url": "assets/products/jbl_tune_520bt_multi_conn_bf836c9b.webp",
-    "is_expired": true,
-    "expired_reason": "Stok Tükendi",
-    "date_added": "10.11.2026 12:06"
   }
 ]

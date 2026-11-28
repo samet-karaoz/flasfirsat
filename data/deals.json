@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal_1795889118_100",
+    "deal_code": "#270",
+    "title": "Sony DualSense Cosmic Red",
+    "old_price": "",
+    "new_price": "4.474,11 TL",
+    "discount_pct": "🔥 #1 ÇOK SATAN",
+    "store_name": "Amazon TR",
+    "store_url": "https://www.amazon.com.tr/dp/B094WRT8PD?tag=flasfirsat04-21",
+    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
+    "net_cost": "",
+    "installment": "Peşin Fiyatına 3 Taksit x 1.491 TL",
+    "coupon_info": "",
+    "category": "general",
+    "image_url": "assets/products/sony_dualsense_cosmic_red_70f80818.webp",
+    "is_expired": false,
+    "expired_reason": "",
+    "date_added": "28.11.2026 18:05"
+  },
+  {
     "id": "deal_1795881907_100",
     "deal_code": "#269",
     "title": "Razer Viper V4 Pro - Kablosuz sime",
@@ -1879,24 +1898,5 @@
     "is_expired": true,
     "expired_reason": "Stok Tükendi",
     "date_added": "10.11.2026 12:06"
-  },
-  {
-    "id": "deal_1794305239_61",
-    "deal_code": "#169",
-    "title": "Powertec TR-758 Profesyonel",
-    "old_price": "1.969 TL",
-    "new_price": "1.459 TL",
-    "discount_pct": "-26%",
-    "store_name": "Amazon TR",
-    "store_url": "https://www.amazon.com.tr/dp/B087Y95SC4?tag=flasfirsat04-21",
-    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
-    "net_cost": "",
-    "installment": "Peşin Fiyatına 3 Taksit x 486 TL",
-    "coupon_info": "",
-    "category": "general",
-    "image_url": "assets/products/powertec_tr_758_profesyon_b4471927.webp",
-    "is_expired": false,
-    "expired_reason": "",
-    "date_added": "10.11.2026 10:07"
   }
 ]

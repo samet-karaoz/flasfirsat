@@ -679,8 +679,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/aula_au75_3_modlu_rgb_hot_64c207a5.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "İndirim Bitti",
     "date_added": "22.11.2026 16:09"
   },
   {
@@ -1553,8 +1553,8 @@
     "coupon_info": "",
     "category": "lifestyle",
     "image_url": "assets/products/stanley_classic_legendary_5c5e16f0.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "İndirim Bitti",
     "date_added": "14.11.2026 18:39"
   },
   {

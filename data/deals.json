@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal_1795950340_100",
+    "deal_code": "#272",
+    "title": "Anker Soundcore Sport X20 Kablosuz",
+    "old_price": "",
+    "new_price": "4.899,00 TL",
+    "discount_pct": "🔥 #1 ÇOK SATAN",
+    "store_name": "Amazon TR",
+    "store_url": "https://www.amazon.com.tr/dp/B0CRT6HQ82?tag=flasfirsat04-21",
+    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
+    "net_cost": "",
+    "installment": "Peşin Fiyatına 3 Taksit x 1.633 TL",
+    "coupon_info": "",
+    "category": "general",
+    "image_url": "assets/products/anker_soundcore_sport_x20_72bc7e1f.webp",
+    "is_expired": false,
+    "expired_reason": "",
+    "date_added": "29.11.2026 11:05"
+  },
+  {
     "id": "deal_1795896404_100",
     "deal_code": "#271",
     "title": "PUMA Erkek spor ayakkabısı",
@@ -1879,24 +1898,5 @@
     "is_expired": false,
     "expired_reason": "",
     "date_added": "10.11.2026 17:06"
-  },
-  {
-    "id": "deal_1794325118_63",
-    "deal_code": "#171",
-    "title": "SoundPEATS Air6 HS Hi-Res",
-    "old_price": "2.359 TL",
-    "new_price": "1.675 TL",
-    "discount_pct": "-29%",
-    "store_name": "Amazon TR",
-    "store_url": "https://www.amazon.com.tr/dp/B0GZH8J5T7?tag=flasfirsat04-21",
-    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
-    "net_cost": "",
-    "installment": "Peşin Fiyatına 3 Taksit x 558 TL",
-    "coupon_info": "",
-    "category": "general",
-    "image_url": "assets/products/soundpeats_air6_hs_hi_res_2eb5d350.webp",
-    "is_expired": false,
-    "expired_reason": "",
-    "date_added": "10.11.2026 15:38"
   }
 ]

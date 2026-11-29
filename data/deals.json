@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal_1795964691_100",
+    "deal_code": "#274",
+    "title": "Xiaomi Sound Pocket S28D 5W IP67 T",
+    "old_price": "",
+    "new_price": "848,70 TL",
+    "discount_pct": "🔥 #1 ÇOK SATAN",
+    "store_name": "Amazon TR",
+    "store_url": "https://www.amazon.com.tr/dp/B0FN7XC2J7?tag=flasfirsat04-21",
+    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
+    "net_cost": "",
+    "installment": "Peşin Fiyatına 3 Taksit",
+    "coupon_info": "",
+    "category": "general",
+    "image_url": "assets/products/xiaomi_sound_pocket_s28d__94b2a32a.webp",
+    "is_expired": false,
+    "expired_reason": "",
+    "date_added": "29.11.2026 15:04"
+  },
+  {
     "id": "deal_1795952372_100",
     "deal_code": "#273",
     "title": "Razer DeathAdder V4 Pro - Ultra Ha",
@@ -1879,24 +1898,5 @@
     "is_expired": false,
     "expired_reason": "",
     "date_added": "11.11.2026 08:07"
-  },
-  {
-    "id": "deal_1794335822_65",
-    "deal_code": "#173",
-    "title": "Razer Ornata V3 Tenkeyless",
-    "old_price": "3.239 TL",
-    "new_price": "2.299 TL",
-    "discount_pct": "-29%",
-    "store_name": "Amazon TR",
-    "store_url": "https://www.amazon.com.tr/dp/B0CCYX7BYL?tag=flasfirsat04-21",
-    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
-    "net_cost": "",
-    "installment": "Peşin Fiyatına 3 Taksit x 766 TL",
-    "coupon_info": "",
-    "category": "general",
-    "image_url": "assets/products/razer_ornata_v3_tenkeyles_69f839b0.webp",
-    "is_expired": false,
-    "expired_reason": "",
-    "date_added": "10.11.2026 18:37"
   }
 ]

@@ -5608,5 +5608,40 @@
     "success": false,
     "platforms": {},
     "error": "Aday fırsatların hiçbiri doğrulanamadı veya video üretilemedi (0 aday test edildi)."
+  },
+  {
+    "timestamp": "2026-11-29 20:01:34",
+    "slot": "23:00 TikTok Gece F/P & Gaming",
+    "target_platform": "tiktok",
+    "success": true,
+    "platforms": {
+      "web": {
+        "status": "ok",
+        "url": "https://flasfirsat.com.tr"
+      },
+      "tiktok": {
+        "status": "error",
+        "error": "Buffer hesabında TikTok kanalı bağlı değil. Lütfen Buffer'a TikTok'u ekleyin."
+      },
+      "instagram": {
+        "status": "error",
+        "error": "'NoneType' object has no attribute 'get'"
+      },
+      "telegram": {
+        "status": "ok",
+        "channel": "-1004415003185"
+      }
+    },
+    "error": null,
+    "deal": {
+      "title": "adidas COURT PLATFORM Kadın Spor",
+      "new_price": "2.222,00 TL",
+      "old_price": "",
+      "discount_pct": "🔥 #1 ÇOK SATAN",
+      "affiliate_url": "https://www.amazon.com.tr/dp/B0B31GY4X3?tag=flasfirsat04-21"
+    },
+    "video_path": "/home/runner/work/flasfirsat/flasfirsat/output/20261129_200605_adidas_court_platform_kadin_sp.mp4",
+    "youtube_video_path": "/home/runner/work/flasfirsat/flasfirsat/output/20261129_200605_adidas_court_platform_kadin_sp.mp4",
+    "caption_text": "Aylardır beklenen büyük indirim nihayet geldi, orijinal adidas kalitesi bu fiyata düşmüşken stoklar erimeden değerlendirin derim...\n#işbirliği #reklam\n\nKızlar, dolabın en joker parçası olmaya aday o efsane adidas Court Platform sonunda en dip fiyata indi! 🤩 Normalde bu tarz ikonik modellerde bu rakamları görmek gerçekten imkansız gibi bir şeydi ama şu an güncel olarak sadece **2.222,00 TL**'ye resmen kapış kapış gidiyor.\n\nPlatform tabanıyla duruşu o kadar asil ve havalı ki, ister eşofmanla ister elbiseyle giy, kombinini direkt bir üst seviyeye taşıyor. Orijinal ürün garantisiyle bu fiyata yakalamak gerçekten büyük şans, numaralar tükenmeden sepeti doldurun derim! 👟🔥\n\nBunu kaçırmamak için profilimizdeki bio linkine tıklayıp sitemizdeki arama kutusuna **276** yazman yeterli, ürüne saniyeler içinde ulaşabilirsin!\n\n🔔 Her gün en dip F/P fırsatları kaçırmamak için bizi TAKİP ET!\n\n📌 Fiyat tekrar uçmadan videoyu KAYDET, lazım olur diye o kombin arkadaşına GÖNDER! ✈️\n\n💬 Sizce bu modelin duruşu nasıl, aranızda kullananlar var mı? Yorumlarda buluşalım 👇\n\n🔔 Her gün en dip F/P fırsatları kaçırmamak için TAKİP ET / ABONE OL!\n\n#indirim #fırsat #adidas"
   }
 ]

@@ -299,8 +299,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/steelseries_qck_performan_433131dd.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "Stok Tükendi",
     "date_added": "27.11.2026 15:05"
   },
   {
@@ -318,8 +318,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/logitech_g502_x_f46e225e.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "Stok Tükendi",
     "date_added": "27.11.2026 11:35"
   },
   {
@@ -1307,7 +1307,7 @@
     "category": "general",
     "image_url": "assets/products/anker_soundcore_p20i_kula_a05bfb9e.webp",
     "is_expired": true,
-    "expired_reason": "Stok Tükendi",
+    "expired_reason": "İndirim Bitti",
     "date_added": "17.11.2026 15:09"
   },
   {
@@ -1705,8 +1705,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/anker_soundcore_select_4__b9c78c50.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "Stok Tükendi",
     "date_added": "13.11.2026 18:39"
   },
   {

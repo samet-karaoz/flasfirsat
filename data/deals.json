@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal_1796036686_100",
+    "deal_code": "#277",
+    "title": "HONOR Earbuds 4 ANC Kulak İçi Blue",
+    "old_price": "",
+    "new_price": "1.804,04 TL",
+    "discount_pct": "🔥 #1 ÇOK SATAN",
+    "store_name": "Amazon TR",
+    "store_url": "https://www.amazon.com.tr/dp/B0GL4PKFKT?tag=flasfirsat04-21",
+    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
+    "net_cost": "",
+    "installment": "Peşin Fiyatına 3 Taksit x 601 TL",
+    "coupon_info": "",
+    "category": "general",
+    "image_url": "assets/products/honor_earbuds_4_anc_kulak_77902df3.webp",
+    "is_expired": false,
+    "expired_reason": "",
+    "date_added": "30.11.2026 11:04"
+  },
+  {
     "id": "deal_1795982787_100",
     "deal_code": "#276",
     "title": "adidas COURT PLATFORM Kadın Spor",
@@ -1879,24 +1898,5 @@
     "is_expired": false,
     "expired_reason": "",
     "date_added": "11.11.2026 17:07"
-  },
-  {
-    "id": "deal_1794398886_68",
-    "deal_code": "#176",
-    "title": "Klasse Longteng Mouse Pad",
-    "old_price": "1.399 TL",
-    "new_price": "999,90 TL",
-    "discount_pct": "-29%",
-    "store_name": "Amazon TR",
-    "store_url": "https://www.amazon.com.tr/dp/B09SYCNZMJ?tag=flasfirsat04-21",
-    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
-    "net_cost": "",
-    "installment": "Peşin Fiyatına 3 Taksit x 333 TL",
-    "coupon_info": "",
-    "category": "gaming",
-    "image_url": "assets/products/klasse_longteng_mouse_pad_d106f194.webp",
-    "is_expired": false,
-    "expired_reason": "",
-    "date_added": "11.11.2026 12:08"
   }
 ]

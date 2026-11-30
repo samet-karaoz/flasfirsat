@@ -584,8 +584,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/msi_23_8_pro_mp245_e14vl_364a79cf.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "İndirim Bitti",
     "date_added": "23.11.2026 15:06"
   },
   {

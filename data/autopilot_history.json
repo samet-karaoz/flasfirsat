@@ -5694,5 +5694,13 @@
     "success": false,
     "platforms": {},
     "error": "Uygun kriterde (yeterli indirim ve stok) fırsat veya çok satan ürün bulunamadı."
+  },
+  {
+    "timestamp": "2026-11-30 16:01:41",
+    "slot": "19:00 TikTok Akşam Gaming & Sneaker",
+    "target_platform": "tiktok",
+    "success": false,
+    "platforms": {},
+    "error": "Uygun kriterde (yeterli indirim ve stok) fırsat veya çok satan ürün bulunamadı."
   }
 ]

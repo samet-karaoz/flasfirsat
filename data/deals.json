@@ -166,8 +166,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/jbl_tune_530bt_e1df5181.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "Stok Tükendi",
     "date_added": "28.11.2026 15:05"
   },
   {
@@ -1439,8 +1439,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/adidas_unisex_ownthegame__429ce442.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "İndirim Bitti",
     "date_added": "15.11.2026 20:07"
   },
   {

@@ -71,8 +71,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/jbl_xtreme_3_siyah_blueto_347ce09d.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "İndirim Bitti",
     "date_added": "29.11.2026 16:05"
   },
   {
@@ -90,8 +90,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/xiaomi_sound_pocket_s28d__94b2a32a.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "İndirim Bitti",
     "date_added": "29.11.2026 15:04"
   },
   {

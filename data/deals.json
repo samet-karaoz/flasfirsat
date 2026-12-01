@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal_1796124896_100",
+    "deal_code": "#280",
+    "title": "PlayStation DualSense® Wireless Co",
+    "old_price": "",
+    "new_price": "4.999,00 TL",
+    "discount_pct": "🔥 #1 ÇOK SATAN",
+    "store_name": "Amazon TR",
+    "store_url": "https://www.amazon.com.tr/dp/B0CQKLDWY8?tag=flasfirsat04-21",
+    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
+    "net_cost": "",
+    "installment": "Peşin Fiyatına 3 Taksit x 1.666 TL",
+    "coupon_info": "",
+    "category": "hardware",
+    "image_url": "assets/products/playstation_dualsense__wi_1f9f9873.webp",
+    "is_expired": false,
+    "expired_reason": "",
+    "date_added": "01.12.2026 11:34"
+  },
+  {
     "id": "deal_1796123115_100",
     "deal_code": "#279",
     "title": "McStorey ZEN XXL Mouse Pad 90x40 c",
@@ -1879,24 +1898,5 @@
     "is_expired": false,
     "expired_reason": "",
     "date_added": "12.11.2026 10:08"
-  },
-  {
-    "id": "deal_1794470859_71",
-    "deal_code": "#179",
-    "title": "Kiko Milano Dudak",
-    "old_price": "",
-    "new_price": "595 TL",
-    "discount_pct": "-25%",
-    "store_name": "Amazon TR",
-    "store_url": "https://www.amazon.com.tr/dp/B0C3VLSVGR?tag=flasfirsat04-21",
-    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
-    "net_cost": "",
-    "installment": "Peşin Fiyatına 3 Taksit",
-    "coupon_info": "200 TL Kupon İndirimi",
-    "category": "general",
-    "image_url": "assets/products/kiko_milano_dudak_b1cc2501.webp",
-    "is_expired": true,
-    "expired_reason": "Stok Tükendi",
-    "date_added": "12.11.2026 08:07"
   }
 ]

@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal_1796123115_100",
+    "deal_code": "#279",
+    "title": "McStorey ZEN XXL Mouse Pad 90x40 c",
+    "old_price": "",
+    "new_price": "559,00 TL",
+    "discount_pct": "🔥 #1 ÇOK SATAN",
+    "store_name": "Amazon TR",
+    "store_url": "https://www.amazon.com.tr/dp/B0H89ZZ957?tag=flasfirsat04-21",
+    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
+    "net_cost": "",
+    "installment": "Peşin Fiyatına 3 Taksit",
+    "coupon_info": "",
+    "category": "gaming",
+    "image_url": "assets/products/mcstorey_zen_xxl_mouse_pa_a02a2daa.webp",
+    "is_expired": false,
+    "expired_reason": "",
+    "date_added": "01.12.2026 11:05"
+  },
+  {
     "id": "deal_1796061925_100",
     "deal_code": "#278",
     "title": "Xiaomi Outdoor 30W",
@@ -1879,24 +1898,5 @@
     "is_expired": true,
     "expired_reason": "Stok Tükendi",
     "date_added": "12.11.2026 08:07"
-  },
-  {
-    "id": "deal_1794422247_70",
-    "deal_code": "#178",
-    "title": "Hawk %75 Kablosuz Klavye",
-    "old_price": "1.499 TL",
-    "new_price": "899,00 TL",
-    "discount_pct": "-40%",
-    "store_name": "Amazon TR",
-    "store_url": "https://www.amazon.com.tr/dp/B0FQCQ6X9R?tag=flasfirsat04-21",
-    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
-    "net_cost": "",
-    "installment": "Peşin Fiyatına 3 Taksit",
-    "coupon_info": "",
-    "category": "general",
-    "image_url": "assets/products/hawk__75_kablosuz_klavye_a9e27922.webp",
-    "is_expired": true,
-    "expired_reason": "İndirim Bitti",
-    "date_added": "11.11.2026 18:37"
   }
 ]

@@ -926,8 +926,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/logitech_mx_master_4_doku_276f7f1a.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "Stok Tükendi",
     "date_added": "21.11.2026 11:07"
   },
   {
@@ -1268,8 +1268,8 @@
     "coupon_info": "Sepette %10 Ek İndirim",
     "category": "gaming",
     "image_url": "assets/products/jbl_c100si__kulakl_k__ct__482c2eb4.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "İndirim Bitti",
     "date_added": "18.11.2026 11:08"
   },
   {
@@ -1287,8 +1287,8 @@
     "coupon_info": "",
     "category": "gaming",
     "image_url": "assets/products/lenovo_n260_sessiz_kablos_52af592e.webp",
-    "is_expired": true,
-    "expired_reason": "Stok Tükendi",
+    "is_expired": false,
+    "expired_reason": "",
     "date_added": "17.11.2026 20:05"
   },
   {
@@ -1686,8 +1686,8 @@
     "coupon_info": "Sepette %10 Ek İndirim",
     "category": "general",
     "image_url": "assets/products/volume_up_mascara_yo_un_7aa4d142.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "İndirim Bitti",
     "date_added": "14.11.2026 12:09"
   },
   {

@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal_1796235258_100",
+    "deal_code": "#285",
+    "title": "HP S1000BK Plus Kablosuz Sessiz Mo",
+    "old_price": "",
+    "new_price": "374,99 TL",
+    "discount_pct": "🔥 #1 ÇOK SATAN",
+    "store_name": "Amazon TR",
+    "store_url": "https://www.amazon.com.tr/dp/B09FLTMVPD?tag=flasfirsat04-21",
+    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
+    "net_cost": "",
+    "installment": "Peşin Fiyatına 3 Taksit",
+    "coupon_info": "",
+    "category": "general",
+    "image_url": "assets/products/hp_s1000bk_plus_kablosuz__6e64272a.webp",
+    "is_expired": false,
+    "expired_reason": "",
+    "date_added": "02.12.2026 18:14"
+  },
+  {
     "id": "deal_1796227498_100",
     "deal_code": "#284",
     "title": "Lenovo KN260 Sessiz Kablosuz Klavy",
@@ -1879,24 +1898,5 @@
     "is_expired": false,
     "expired_reason": "",
     "date_added": "13.11.2026 08:07"
-  },
-  {
-    "id": "deal_1794503404_76",
-    "deal_code": "#184",
-    "title": "Maybelline New York Fit Me",
-    "old_price": "267 TL",
-    "new_price": "192 TL",
-    "discount_pct": "-28%",
-    "store_name": "Amazon TR",
-    "store_url": "https://www.amazon.com.tr/dp/B0FDWT4TLG?tag=flasfirsat04-21",
-    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
-    "net_cost": "",
-    "installment": "Peşin Fiyatına 3 Taksit",
-    "coupon_info": "",
-    "category": "general",
-    "image_url": "assets/products/maybelline_new_york_fit_m_091000dc.webp",
-    "is_expired": true,
-    "expired_reason": "İndirim Bitti",
-    "date_added": "12.11.2026 17:10"
   }
 ]

@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal_1796223928_100",
+    "deal_code": "#283",
+    "title": "Logitech MK470 Slim Combo Kablosuz",
+    "old_price": "",
+    "new_price": "2.089,00 TL",
+    "discount_pct": "🔥 #1 ÇOK SATAN",
+    "store_name": "Amazon TR",
+    "store_url": "https://www.amazon.com.tr/dp/B07W6JCF7M?tag=flasfirsat04-21",
+    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
+    "net_cost": "",
+    "installment": "Peşin Fiyatına 3 Taksit x 696 TL",
+    "coupon_info": "",
+    "category": "general",
+    "image_url": "assets/products/logitech_mk470_slim_combo_902ad723.webp",
+    "is_expired": false,
+    "expired_reason": "",
+    "date_added": "02.12.2026 15:05"
+  },
+  {
     "id": "deal_1796211293_100",
     "deal_code": "#282",
     "title": "Logitech MK120 USB Kablolu Klavye",
@@ -1879,24 +1898,5 @@
     "is_expired": true,
     "expired_reason": "Stok Tükendi",
     "date_added": "12.11.2026 15:47"
-  },
-  {
-    "id": "deal_1794486357_74",
-    "deal_code": "#182",
-    "title": "Razer Wireless Charging Puck",
-    "old_price": "938 TL",
-    "new_price": "721,91 TL",
-    "discount_pct": "-23%",
-    "store_name": "Amazon TR",
-    "store_url": "https://www.amazon.com.tr/dp/B0BBGXF5BZ?tag=flasfirsat04-21",
-    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
-    "net_cost": "",
-    "installment": "Peşin Fiyatına 3 Taksit",
-    "coupon_info": "",
-    "category": "general",
-    "image_url": "assets/products/razer_wireless_charging_p_424302ab.webp",
-    "is_expired": true,
-    "expired_reason": "İndirim Bitti",
-    "date_added": "12.11.2026 15:25"
   }
 ]

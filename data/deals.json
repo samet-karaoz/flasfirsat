@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal_1796227498_100",
+    "deal_code": "#284",
+    "title": "Lenovo KN260 Sessiz Kablosuz Klavy",
+    "old_price": "",
+    "new_price": "829,00 TL",
+    "discount_pct": "🔥 #1 ÇOK SATAN",
+    "store_name": "Amazon TR",
+    "store_url": "https://www.amazon.com.tr/dp/B0GZWV6WK1?tag=flasfirsat04-21",
+    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
+    "net_cost": "",
+    "installment": "Peşin Fiyatına 3 Taksit",
+    "coupon_info": "",
+    "category": "general",
+    "image_url": "assets/products/lenovo_kn260_sessiz_kablo_635db6ef.webp",
+    "is_expired": false,
+    "expired_reason": "",
+    "date_added": "02.12.2026 16:04"
+  },
+  {
     "id": "deal_1796223928_100",
     "deal_code": "#283",
     "title": "Logitech MK470 Slim Combo Kablosuz",
@@ -1879,24 +1898,5 @@
     "is_expired": true,
     "expired_reason": "İndirim Bitti",
     "date_added": "12.11.2026 17:10"
-  },
-  {
-    "id": "deal_1794487626_75",
-    "deal_code": "#183",
-    "title": "Anker Soundcore Q20i Bluetooth Kulaklık",
-    "old_price": "3.004 TL",
-    "new_price": "2.499 TL",
-    "discount_pct": "-17%",
-    "store_name": "Amazon TR",
-    "store_url": "https://www.amazon.com.tr/dp/B0C3HCD34R?tag=flasfirsat04-21",
-    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
-    "net_cost": "",
-    "installment": "Peşin Fiyatına 3 Taksit x 833 TL",
-    "coupon_info": "",
-    "category": "gaming",
-    "image_url": "assets/products/anker_soundcore_q20i_blue_75d5b3f8.webp",
-    "is_expired": true,
-    "expired_reason": "Stok Tükendi",
-    "date_added": "12.11.2026 15:47"
   }
 ]

@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal_1796295958_100",
+    "deal_code": "#286",
+    "title": "Havit Gamenote H2002D 53mm Speaker",
+    "old_price": "",
+    "new_price": "1.727,08 TL",
+    "discount_pct": "🔥 #1 ÇOK SATAN",
+    "store_name": "Amazon TR",
+    "store_url": "https://www.amazon.com.tr/dp/B07Y2G7VX5?tag=flasfirsat04-21",
+    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
+    "net_cost": "",
+    "installment": "Peşin Fiyatına 3 Taksit x 576 TL",
+    "coupon_info": "",
+    "category": "general",
+    "image_url": "assets/products/havit_gamenote_h2002d_53m_30df0ae4.webp",
+    "is_expired": false,
+    "expired_reason": "",
+    "date_added": "03.12.2026 11:05"
+  },
+  {
     "id": "deal_1796235258_100",
     "deal_code": "#285",
     "title": "HP S1000BK Plus Kablosuz Sessiz Mo",
@@ -1879,24 +1898,5 @@
     "is_expired": true,
     "expired_reason": "İndirim Bitti",
     "date_added": "13.11.2026 10:07"
-  },
-  {
-    "id": "deal_1794557248_77",
-    "deal_code": "#185",
-    "title": "Kablolu Kulak İçi Kulaklık 3",
-    "old_price": "149 TL",
-    "new_price": "124 TL",
-    "discount_pct": "-17%",
-    "store_name": "Amazon TR",
-    "store_url": "https://www.amazon.com.tr/dp/B0HPB8XRY2?tag=flasfirsat04-21",
-    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
-    "net_cost": "",
-    "installment": "Peşin Fiyatına 3 Taksit",
-    "coupon_info": "",
-    "category": "gaming",
-    "image_url": "assets/products/kablolu_kulak___i_kulakl__7dde654f.webp",
-    "is_expired": false,
-    "expired_reason": "",
-    "date_added": "13.11.2026 08:07"
   }
 ]

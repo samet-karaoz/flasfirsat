@@ -6102,5 +6102,38 @@
     "success": false,
     "platforms": {},
     "error": "Uygun kriterde (yeterli indirim ve stok) fırsat veya çok satan ürün bulunamadı."
+  },
+  {
+    "timestamp": "2026-12-03 18:15:25",
+    "slot": "21:00 YouTube Prime Time F/P",
+    "target_platform": "youtube",
+    "success": true,
+    "platforms": {
+      "web": {
+        "status": "ok",
+        "url": "https://flasfirsat.com.tr"
+      },
+      "youtube": {
+        "status": "ok",
+        "url": "https://www.youtube.com/shorts/qAY1ftpXksY",
+        "comment_ok": true,
+        "comment_needs_reauth": false
+      },
+      "telegram": {
+        "status": "ok",
+        "channel": "-1004415003185"
+      }
+    },
+    "error": null,
+    "deal": {
+      "title": "SteelSeries Rival 5 Oyuncu Mouse,",
+      "new_price": "1.702,00 TL",
+      "old_price": "",
+      "discount_pct": "🔥 #1 ÇOK SATAN",
+      "affiliate_url": "https://www.amazon.com.tr/dp/B093QD2KW4?tag=flasfirsat04-21"
+    },
+    "video_path": "/home/runner/work/flasfirsat/flasfirsat/output/20261203_181820_steelseries_rival_5_oyuncu_mou.mp4",
+    "youtube_video_path": "/home/runner/work/flasfirsat/flasfirsat/output/20261203_181820_steelseries_rival_5_oyuncu_mou.mp4",
+    "caption_text": "Aylardır beklenen o büyük indirim nihayet geldi, elini çabuk tutan orijinal SteelSeries kalitesini bu fiyata kapar!\n#işbirliği #reklam\n\nGençler selam! Piyasada adı bilinen o sağlam oyuncu farelerine servet ödeme devri kapanıyor. SteelSeries Rival 5, efsane ergonomisi ve nokta atışı sensörüyle şu an Türkiye'nin 1 numarası seçilmiş durumda ve son zamanların en kusursuz dip fiyatına indi!\n\nPiyasayı altüst eden güncel fiyatı sadece **1.702,00 TL**!\n\nEski fiyat şişirmelerine girmemize gerek yok, rakam ortada; bu performans ve orijinal kalite bu bütçeye gerçekten bir daha çok zor gelir. Stoklar erimeye başladı bile, benden söylemesi.\n\n🏃‍♂️ **Nasıl Bulacaksınız?**\n\nProfilimizdeki (BİO) bağlantıya tıklayın, açılan sitemizdeki arama kutusuna **288** yazın, ürüne saniyeler içinde ulaşın! Açıklamalara asla link bırakmıyoruz, direkt sitemizden bakın.\n\n🔔 Her gün en dip F/P fırsatları kaçırmamak için sayfayı TAKİP ETmeyi unutma!\n\n📌 Fiyat tekrar uçmadan videoyu KAYDET, \"kanka bana da lazım\" diyen o arkadaşına GÖNDER! ✈️\n\n💬 Sizce bu fiyata bu performans nasıl? Kullananlar yorumlarda buluşalım 👇\n\n🔔 Her gün en dip F/P fırsatları kaçırmamak için TAKİP ET / ABONE OL!\n\n#indirim #fırsat #oyuncumouse"
   }
 ]

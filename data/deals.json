@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal_1796321919_100",
+    "deal_code": "#288",
+    "title": "SteelSeries Rival 5 Oyuncu Mouse,",
+    "old_price": "",
+    "new_price": "1.702,00 TL",
+    "discount_pct": "🔥 #1 ÇOK SATAN",
+    "store_name": "Amazon TR",
+    "store_url": "https://www.amazon.com.tr/dp/B093QD2KW4?tag=flasfirsat04-21",
+    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
+    "net_cost": "",
+    "installment": "Peşin Fiyatına 3 Taksit x 567 TL",
+    "coupon_info": "",
+    "category": "gaming",
+    "image_url": "assets/products/steelseries_rival_5_oyunc_da3b282e.webp",
+    "is_expired": false,
+    "expired_reason": "",
+    "date_added": "03.12.2026 18:18"
+  },
+  {
     "id": "deal_1796297887_100",
     "deal_code": "#287",
     "title": "Razer Gigantus V2 Büyük - Hız ve K",
@@ -1879,24 +1898,5 @@
     "is_expired": true,
     "expired_reason": "Stok Tükendi",
     "date_added": "13.11.2026 18:39"
-  },
-  {
-    "id": "deal_1794584307_80",
-    "deal_code": "#188",
-    "title": "Stevig 4 Camp Klasik Vakumlu",
-    "old_price": "1.899 TL",
-    "new_price": "1.199 TL",
-    "discount_pct": "-37%",
-    "store_name": "Amazon TR",
-    "store_url": "https://www.amazon.com.tr/dp/B0HPY7XXFX?tag=flasfirsat04-21",
-    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
-    "net_cost": "",
-    "installment": "Peşin Fiyatına 3 Taksit x 400 TL",
-    "coupon_info": "",
-    "category": "general",
-    "image_url": "assets/products/stevig_4_camp_klasik_vaku_2fd09716.webp",
-    "is_expired": true,
-    "expired_reason": "İndirim Bitti",
-    "date_added": "13.11.2026 15:38"
   }
 ]

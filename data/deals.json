@@ -90,8 +90,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/logitech_mk470_slim_combo_902ad723.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "Stok Tükendi",
     "date_added": "02.12.2026 15:05"
   },
   {

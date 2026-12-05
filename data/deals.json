@@ -204,8 +204,8 @@
     "coupon_info": "",
     "category": "hardware",
     "image_url": "assets/products/logitech_mk120_usb_kablol_315d2474.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "İndirim Bitti",
     "date_added": "02.12.2026 11:34"
   },
   {
@@ -318,8 +318,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/adidas_court_platform_kad_1652fb26.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "İndirim Bitti",
     "date_added": "29.11.2026 20:06"
   },
   {
@@ -869,8 +869,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/adidas_tensaur_sport_2_0__7618f65c.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "Stok Tükendi",
     "date_added": "23.11.2026 16:06"
   },
   {

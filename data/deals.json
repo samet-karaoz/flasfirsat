@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal_1796493875_100",
+    "deal_code": "#292",
+    "title": "adidas GALAXY 6 W Spor AyakkabıKad",
+    "old_price": "",
+    "new_price": "1.718,26 TL",
+    "discount_pct": "🔥 #1 ÇOK SATAN",
+    "store_name": "Amazon TR",
+    "store_url": "https://www.amazon.com.tr/dp/B09VXW5WSB?tag=flasfirsat04-21",
+    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
+    "net_cost": "",
+    "installment": "Peşin Fiyatına 3 Taksit x 573 TL",
+    "coupon_info": "",
+    "category": "general",
+    "image_url": "assets/products/adidas_galaxy_6_w_spor_ay_81046be8.webp",
+    "is_expired": false,
+    "expired_reason": "",
+    "date_added": "05.12.2026 18:04"
+  },
+  {
     "id": "deal_1796483078_100",
     "deal_code": "#291",
     "title": "Xbox Wireless Controller Heart Bre",
@@ -1879,24 +1898,5 @@
     "is_expired": true,
     "expired_reason": "İndirim Bitti",
     "date_added": "14.11.2026 15:40"
-  },
-  {
-    "id": "deal_1794658160_84",
-    "deal_code": "#192",
-    "title": "Volume Up Mascara Yoğun",
-    "old_price": "418 TL",
-    "new_price": "350 TL",
-    "discount_pct": "-16%",
-    "store_name": "Amazon TR",
-    "store_url": "https://www.amazon.com.tr/dp/B0FQPCDDLT?tag=flasfirsat04-21",
-    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
-    "net_cost": "",
-    "installment": "Peşin Fiyatına 3 Taksit",
-    "coupon_info": "Sepette %10 Ek İndirim",
-    "category": "general",
-    "image_url": "assets/products/volume_up_mascara_yo_un_7aa4d142.webp",
-    "is_expired": true,
-    "expired_reason": "İndirim Bitti",
-    "date_added": "14.11.2026 12:09"
   }
 ]

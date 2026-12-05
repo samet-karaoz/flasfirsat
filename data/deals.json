@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal_1796483078_100",
+    "deal_code": "#291",
+    "title": "Xbox Wireless Controller Heart Bre",
+    "old_price": "",
+    "new_price": "5.147,00 TL",
+    "discount_pct": "🔥 #1 ÇOK SATAN",
+    "store_name": "Amazon TR",
+    "store_url": "https://www.amazon.com.tr/dp/B0FKGT9YN6?tag=flasfirsat04-21",
+    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
+    "net_cost": "",
+    "installment": "Peşin Fiyatına 3 Taksit x 1.716 TL",
+    "coupon_info": "",
+    "category": "general",
+    "image_url": "assets/products/xbox_wireless_controller__3531b39a.webp",
+    "is_expired": false,
+    "expired_reason": "",
+    "date_added": "05.12.2026 15:04"
+  },
+  {
     "id": "deal_1796470630_100",
     "deal_code": "#290",
     "title": "Logitech MX Keys S Kablosuz Klavye",
@@ -1879,24 +1898,5 @@
     "is_expired": true,
     "expired_reason": "İndirim Bitti",
     "date_added": "14.11.2026 12:09"
-  },
-  {
-    "id": "deal_1794650836_83",
-    "deal_code": "#191",
-    "title": "Kiko Milano RUJ",
-    "old_price": "745 TL",
-    "new_price": "545 TL",
-    "discount_pct": "-27%",
-    "store_name": "Amazon TR",
-    "store_url": "https://www.amazon.com.tr/dp/B077DHDY5J?tag=flasfirsat04-21",
-    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
-    "net_cost": "",
-    "installment": "Peşin Fiyatına 3 Taksit",
-    "coupon_info": "",
-    "category": "general",
-    "image_url": "assets/products/kiko_milano_ruj_e3d21aad.webp",
-    "is_expired": true,
-    "expired_reason": "Stok Tükendi",
-    "date_added": "14.11.2026 10:07"
   }
 ]

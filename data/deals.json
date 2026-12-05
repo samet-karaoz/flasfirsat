@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal_1796470630_100",
+    "deal_code": "#290",
+    "title": "Logitech MX Keys S Kablosuz Klavye",
+    "old_price": "",
+    "new_price": "5.799,00 TL",
+    "discount_pct": "🔥 #1 ÇOK SATAN",
+    "store_name": "Amazon TR",
+    "store_url": "https://www.amazon.com.tr/dp/B07W6JN5BK?tag=flasfirsat04-21",
+    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
+    "net_cost": "",
+    "installment": "Peşin Fiyatına 3 Taksit x 1.933 TL",
+    "coupon_info": "",
+    "category": "general",
+    "image_url": "assets/products/logitech_mx_keys_s_kablos_05cc01f2.webp",
+    "is_expired": false,
+    "expired_reason": "",
+    "date_added": "05.12.2026 11:37"
+  },
+  {
     "id": "deal_1796396731_100",
     "deal_code": "#289",
     "title": "Logitech MK295 Kablosuz Sessiz Kla",
@@ -1879,24 +1898,5 @@
     "is_expired": true,
     "expired_reason": "Stok Tükendi",
     "date_added": "14.11.2026 10:07"
-  },
-  {
-    "id": "deal_1794643708_82",
-    "deal_code": "#190",
-    "title": "Stanley Quencher Pipetli",
-    "old_price": "1.799 TL",
-    "new_price": "1.402,50 TL",
-    "discount_pct": "-22%",
-    "store_name": "Amazon TR",
-    "store_url": "https://www.amazon.com.tr/dp/B0DFWVN7KM?tag=flasfirsat04-21",
-    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
-    "net_cost": "",
-    "installment": "Peşin Fiyatına 3 Taksit x 467 TL",
-    "coupon_info": "",
-    "category": "lifestyle",
-    "image_url": "assets/products/stanley_quencher_pipetli_089098bd.webp",
-    "is_expired": true,
-    "expired_reason": "İndirim Bitti",
-    "date_added": "14.11.2026 08:08"
   }
 ]

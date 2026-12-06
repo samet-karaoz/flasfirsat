@@ -14,8 +14,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/adidas_galaxy_6_w_spor_ay_81046be8.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "İndirim Bitti",
     "date_added": "05.12.2026 18:04"
   },
   {
@@ -90,8 +90,8 @@
     "coupon_info": "",
     "category": "gaming",
     "image_url": "assets/products/steelseries_rival_5_oyunc_da3b282e.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "Stok Tükendi",
     "date_added": "03.12.2026 18:18"
   },
   {
@@ -338,7 +338,7 @@
     "category": "general",
     "image_url": "assets/products/jbl_xtreme_3_siyah_blueto_347ce09d.webp",
     "is_expired": true,
-    "expired_reason": "Stok Tükendi",
+    "expired_reason": "İndirim Bitti",
     "date_added": "29.11.2026 16:05"
   },
   {
@@ -755,8 +755,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/puma_puma_smash_3_0_buck__1e80327d.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "Stok Tükendi",
     "date_added": "24.11.2026 18:05"
   },
   {
@@ -794,7 +794,7 @@
     "category": "general",
     "image_url": "assets/products/jbl_charge6__bluetooth_ho_581b9cfe.webp",
     "is_expired": true,
-    "expired_reason": "İndirim Bitti",
+    "expired_reason": "Stok Tükendi",
     "date_added": "24.11.2026 15:05"
   },
   {
@@ -926,8 +926,8 @@
     "coupon_info": "",
     "category": "gaming",
     "image_url": "assets/products/logitech_m170_kablosuz_mo_75690f93.webp",
-    "is_expired": true,
-    "expired_reason": "İndirim Bitti",
+    "is_expired": false,
+    "expired_reason": "",
     "date_added": "23.11.2026 11:07"
   },
   {
@@ -1003,7 +1003,7 @@
     "category": "general",
     "image_url": "assets/products/msi_forge_gm300_siyah_kab_c8803148.webp",
     "is_expired": true,
-    "expired_reason": "İndirim Bitti",
+    "expired_reason": "Stok Tükendi",
     "date_added": "22.11.2026 15:05"
   },
   {
@@ -1059,8 +1059,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/crocs_crocband_moda_ayakk_cb0d6bc7.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "İndirim Bitti",
     "date_added": "21.11.2026 20:07"
   },
   {
@@ -1097,8 +1097,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/adidas_breaknet_2_0_erkek_dc40a0d2.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "İndirim Bitti",
     "date_added": "21.11.2026 16:07"
   },
   {
@@ -1192,8 +1192,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/samsung_eo_ic100b_type_c__07936804.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "Stok Tükendi",
     "date_added": "20.11.2026 18:10"
   },
   {
@@ -1440,7 +1440,7 @@
     "category": "gaming",
     "image_url": "assets/products/mcstorey_90x40_cm_mouse_p_562774d2.webp",
     "is_expired": true,
-    "expired_reason": "Stok Tükendi",
+    "expired_reason": "İndirim Bitti",
     "date_added": "18.11.2026 16:03"
   },
   {
@@ -1686,8 +1686,8 @@
     "coupon_info": "2500 TL Kupon İndirimi",
     "category": "hardware",
     "image_url": "assets/products/aula_n_108_1_1_usb_aux_c1850fe1.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "İndirim Bitti",
     "date_added": "16.11.2026 15:06"
   },
   {
@@ -1782,7 +1782,7 @@
     "category": "general",
     "image_url": "assets/products/anker_soundcore_v20i_blue_933e952b.webp",
     "is_expired": true,
-    "expired_reason": "İndirim Bitti",
+    "expired_reason": "Stok Tükendi",
     "date_added": "15.11.2026 16:08"
   },
   {
@@ -1800,8 +1800,8 @@
     "coupon_info": "",
     "category": "gaming",
     "image_url": "assets/products/apple_earpods__3_5_mm_kul_fd1e873d.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "İndirim Bitti",
     "date_added": "15.11.2026 12:10"
   },
   {

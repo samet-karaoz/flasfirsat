@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal_1796556963_100",
+    "deal_code": "#294",
+    "title": "Logitech Pebble Keys 2 K380s",
+    "old_price": "",
+    "new_price": "1.350,00 TL",
+    "discount_pct": "🔥 #1 ÇOK SATAN",
+    "store_name": "Amazon TR",
+    "store_url": "https://www.amazon.com.tr/dp/B07W6JJBS1?tag=flasfirsat04-21",
+    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
+    "net_cost": "",
+    "installment": "Peşin Fiyatına 3 Taksit x 450 TL",
+    "coupon_info": "",
+    "category": "general",
+    "image_url": "assets/products/logitech_pebble_keys_2_k3_680b70b5.webp",
+    "is_expired": false,
+    "expired_reason": "",
+    "date_added": "06.12.2026 11:36"
+  },
+  {
     "id": "deal_1796555079_100",
     "deal_code": "#293",
     "title": "Logitech PRO X2 SUPERSTRIKE LIGHTS",
@@ -1879,24 +1898,5 @@
     "is_expired": true,
     "expired_reason": "İndirim Bitti",
     "date_added": "14.11.2026 18:39"
-  },
-  {
-    "id": "deal_1794676031_86",
-    "deal_code": "#194",
-    "title": "Flormar Mat Bitişli Suya",
-    "old_price": "150 TL",
-    "new_price": "111 TL",
-    "discount_pct": "-26%",
-    "store_name": "Amazon TR",
-    "store_url": "https://www.amazon.com.tr/dp/B07F5YGFBT?tag=flasfirsat04-21",
-    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
-    "net_cost": "",
-    "installment": "Peşin Fiyatına 3 Taksit",
-    "coupon_info": "",
-    "category": "general",
-    "image_url": "assets/products/flormar_mat_biti_li_suya_079e1172.webp",
-    "is_expired": true,
-    "expired_reason": "İndirim Bitti",
-    "date_added": "14.11.2026 17:07"
   }
 ]

@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal_1796569490_100",
+    "deal_code": "#295",
+    "title": "GameSir Nova 2 Lite Hall Effect 2.",
+    "old_price": "",
+    "new_price": "2.775,00 TL",
+    "discount_pct": "🔥 #1 ÇOK SATAN",
+    "store_name": "Amazon TR",
+    "store_url": "https://www.amazon.com.tr/dp/B0FZWBQL82?tag=flasfirsat04-21",
+    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
+    "net_cost": "",
+    "installment": "Peşin Fiyatına 3 Taksit x 925 TL",
+    "coupon_info": "",
+    "category": "general",
+    "image_url": "assets/products/gamesir_nova_2_lite_hall__0d9da747.webp",
+    "is_expired": false,
+    "expired_reason": "",
+    "date_added": "06.12.2026 15:04"
+  },
+  {
     "id": "deal_1796556963_100",
     "deal_code": "#294",
     "title": "Logitech Pebble Keys 2 K380s",
@@ -1879,24 +1898,5 @@
     "is_expired": true,
     "expired_reason": "İndirim Bitti",
     "date_added": "15.11.2026 08:07"
-  },
-  {
-    "id": "deal_1794681586_87",
-    "deal_code": "#195",
-    "title": "STANLEY Classic Legendary",
-    "old_price": "1.749 TL",
-    "new_price": "1.249 TL",
-    "discount_pct": "-29%",
-    "store_name": "Amazon TR",
-    "store_url": "https://www.amazon.com.tr/dp/B0FZVW74BG?tag=flasfirsat04-21",
-    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
-    "net_cost": "",
-    "installment": "Peşin Fiyatına 3 Taksit x 416 TL",
-    "coupon_info": "",
-    "category": "lifestyle",
-    "image_url": "assets/products/stanley_classic_legendary_5c5e16f0.webp",
-    "is_expired": true,
-    "expired_reason": "İndirim Bitti",
-    "date_added": "14.11.2026 18:39"
   }
 ]

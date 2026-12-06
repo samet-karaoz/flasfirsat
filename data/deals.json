@@ -509,7 +509,7 @@
     "category": "general",
     "image_url": "assets/products/aula_f75_mekanik_rgb_tkl__0495a367.webp",
     "is_expired": true,
-    "expired_reason": "İndirim Bitti",
+    "expired_reason": "Stok Tükendi",
     "date_added": "28.11.2026 11:06"
   },
   {
@@ -566,7 +566,7 @@
     "category": "general",
     "image_url": "assets/products/steelseries_qck_performan_433131dd.webp",
     "is_expired": true,
-    "expired_reason": "Stok Tükendi",
+    "expired_reason": "İndirim Bitti",
     "date_added": "27.11.2026 15:05"
   },
   {
@@ -1021,8 +1021,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/adidas_vs_pace_2_0_ayakka_b6b822f8.webp",
-    "is_expired": true,
-    "expired_reason": "İndirim Bitti",
+    "is_expired": false,
+    "expired_reason": "",
     "date_added": "22.11.2026 11:43"
   },
   {

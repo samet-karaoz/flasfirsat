@@ -6470,5 +6470,13 @@
     "success": false,
     "platforms": {},
     "error": "Uygun kriterde (yeterli indirim ve stok) fırsat veya çok satan ürün bulunamadı."
+  },
+  {
+    "timestamp": "2026-12-07 11:31:21",
+    "slot": "14:30 YouTube Öğleden Sonra F/P",
+    "target_platform": "youtube",
+    "success": false,
+    "platforms": {},
+    "error": "Uygun kriterde (yeterli indirim ve stok) fırsat veya çok satan ürün bulunamadı."
   }
 ]

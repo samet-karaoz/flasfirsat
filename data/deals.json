@@ -566,7 +566,7 @@
     "category": "general",
     "image_url": "assets/products/aula_f75_mekanik_rgb_tkl__0495a367.webp",
     "is_expired": true,
-    "expired_reason": "İndirim Bitti",
+    "expired_reason": "Stok Tükendi",
     "date_added": "28.11.2026 11:06"
   },
   {
@@ -1667,8 +1667,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/xbox_wireless_controller__d18bcad0.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "İndirim Bitti",
     "date_added": "17.11.2026 11:07"
   },
   {

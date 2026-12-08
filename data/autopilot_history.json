@@ -6561,5 +6561,40 @@
     "success": false,
     "platforms": {},
     "error": "Aday fırsatların hiçbiri doğrulanamadı veya video üretilemedi (1 aday test edildi)."
+  },
+  {
+    "timestamp": "2026-12-08 16:01:27",
+    "slot": "19:00 TikTok Akşam Gaming & Sneaker",
+    "target_platform": "tiktok",
+    "success": true,
+    "platforms": {
+      "web": {
+        "status": "ok",
+        "url": "https://flasfirsat.com.tr"
+      },
+      "tiktok": {
+        "status": "error",
+        "error": "Buffer hesabında TikTok kanalı bağlı değil. Lütfen Buffer'a TikTok'u ekleyin."
+      },
+      "instagram": {
+        "status": "error",
+        "error": "'NoneType' object has no attribute 'get'"
+      },
+      "telegram": {
+        "status": "ok",
+        "channel": "-1004415003185"
+      }
+    },
+    "error": null,
+    "deal": {
+      "title": "Sony DualSense Kablosuz Kumanda",
+      "new_price": "5.999,00 TL",
+      "old_price": "",
+      "discount_pct": "🔥 #1 ÇOK SATAN",
+      "affiliate_url": "https://www.amazon.com.tr/dp/B08H99BPJN?tag=flasfirsat04-21"
+    },
+    "video_path": "/home/runner/work/flasfirsat/flasfirsat/output/20261208_160450_sony_dualsense_kablosuz_kumand.mp4",
+    "youtube_video_path": "/home/runner/work/flasfirsat/flasfirsat/output/20261208_160450_sony_dualsense_kablosuz_kumand.mp4",
+    "caption_text": "Aylardır beklenen büyük indirim nihayet geldi, orijinal Sony DualSense bu dip fiyata stoklar tükenmeden değerlendirilir, bir daha bu seviyeleri görmek zor...\n#işbirliği #reklam\n\nOrijinal kutusunda, garantili kapalı kutu Sony DualSense Kablosuz Kumanda güncellenen fiyatlarla tam aradığınız seviyeye indi! Piyasada sahteleri orjinallerinden ayırt edilmez olmuşken, doğrudan resmi ve güvenilir satıcıdaki bu **5.999,00 TL**'lik kaçırılmayacak fırsat resmen ilaç gibi geldi.\n\n🎮  Çok Satanlar listesinden inmeyen bu canavarı bu rakama bulmuşken sepeti boş bırakmayın derim.\n\n🎟️ Profilimizdeki internet sitemize girip arama çubuğuna **297** yazarak ürüne saniyeler içinde ulaşabilirsiniz!\n\n🔗 Ürün bağlantısı profilimizdeki (BİO) internet sitemizde aktif!\n\n🔔 Her gün en dip F/P fırsatları kaçırmamak için bizi TAKİP ET!\n\n📌 Fiyat tekrar uçmadan videoyu KAYDET, lazım olur diye o oyun bağımlısı arkadaşına GÖNDER! ✈️\n\n💬 Sizce yeni nesil kollarda en iyi renk hangisi, aranızda kullananlar var mı? Yorumlarda buluşalım 👇\n\n🔔 Her gün en dip F/P fırsatları kaçırmamak için TAKİP ET / ABONE OL!\n\n#indirim #fırsat #sonydualsense"
   }
 ]

@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal_1796727957_100",
+    "deal_code": "#296",
+    "title": "Logitech K270 Kablosuz Klavye, Tuş",
+    "old_price": "",
+    "new_price": "749,00 TL",
+    "discount_pct": "🔥 #1 ÇOK SATAN",
+    "store_name": "Amazon TR",
+    "store_url": "https://www.amazon.com.tr/dp/B00DJ3GUYK?tag=flasfirsat04-21",
+    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
+    "net_cost": "",
+    "installment": "Peşin Fiyatına 3 Taksit",
+    "coupon_info": "",
+    "category": "general",
+    "image_url": "assets/products/logitech_k270_kablosuz_kl_803416e8.webp",
+    "is_expired": false,
+    "expired_reason": "",
+    "date_added": "08.12.2026 11:05"
+  },
+  {
     "id": "deal_1796569490_100",
     "deal_code": "#295",
     "title": "GameSir Nova 2 Lite Hall Effect 2.",
@@ -1879,24 +1898,5 @@
     "is_expired": false,
     "expired_reason": "",
     "date_added": "15.11.2026 10:06"
-  },
-  {
-    "id": "deal_1794730055_87",
-    "deal_code": "#196",
-    "title": "Black Deer Gaming Mouse Pad",
-    "old_price": "549 TL",
-    "new_price": "429 TL",
-    "discount_pct": "-22%",
-    "store_name": "Amazon TR",
-    "store_url": "https://www.amazon.com.tr/dp/B0G4R2H5G8?tag=flasfirsat04-21",
-    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
-    "net_cost": "",
-    "installment": "Peşin Fiyatına 3 Taksit",
-    "coupon_info": "",
-    "category": "gaming",
-    "image_url": "assets/products/black_deer_gaming_mouse_p_e6707eb1.webp",
-    "is_expired": true,
-    "expired_reason": "İndirim Bitti",
-    "date_added": "15.11.2026 08:07"
   }
 ]

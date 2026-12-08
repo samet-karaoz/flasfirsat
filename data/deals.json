@@ -109,8 +109,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/xbox_wireless_controller__3531b39a.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "Stok Tükendi",
     "date_added": "05.12.2026 15:04"
   },
   {
@@ -242,8 +242,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/lenovo_kn260_sessiz_kablo_635db6ef.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "Stok Tükendi",
     "date_added": "02.12.2026 16:04"
   },
   {
@@ -585,7 +585,7 @@
     "category": "general",
     "image_url": "assets/products/aula_f75_mekanik_rgb_tkl__0495a367.webp",
     "is_expired": true,
-    "expired_reason": "Stok Tükendi",
+    "expired_reason": "İndirim Bitti",
     "date_added": "28.11.2026 11:06"
   },
   {
@@ -964,8 +964,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/msi_23_8_pro_mp245_e14vl_364a79cf.webp",
-    "is_expired": true,
-    "expired_reason": "İndirim Bitti",
+    "is_expired": false,
+    "expired_reason": "",
     "date_added": "23.11.2026 15:06"
   },
   {
@@ -1002,8 +1002,8 @@
     "coupon_info": "",
     "category": "gaming",
     "image_url": "assets/products/logitech_m170_kablosuz_mo_75690f93.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "İndirim Bitti",
     "date_added": "23.11.2026 11:07"
   },
   {
@@ -1078,8 +1078,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/msi_forge_gm300_siyah_kab_c8803148.webp",
-    "is_expired": true,
-    "expired_reason": "Stok Tükendi",
+    "is_expired": false,
+    "expired_reason": "",
     "date_added": "22.11.2026 15:05"
   },
   {
@@ -1230,8 +1230,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/logitech_mx_master_4_doku_276f7f1a.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "İndirim Bitti",
     "date_added": "21.11.2026 11:07"
   },
   {
@@ -1326,7 +1326,7 @@
     "category": "gaming",
     "image_url": "assets/products/logitech_g_g213_rgb_kablo_2189454b.webp",
     "is_expired": true,
-    "expired_reason": "İndirim Bitti",
+    "expired_reason": "Stok Tükendi",
     "date_added": "20.11.2026 11:40"
   },
   {

@@ -6604,5 +6604,13 @@
     "success": false,
     "platforms": {},
     "error": "Uygun kriterde (yeterli indirim ve stok) fırsat veya çok satan ürün bulunamadı."
+  },
+  {
+    "timestamp": "2026-12-08 20:01:24",
+    "slot": "23:00 TikTok Gece F/P & Gaming",
+    "target_platform": "tiktok",
+    "success": false,
+    "platforms": {},
+    "error": "Aday fırsatların hiçbiri doğrulanamadı veya video üretilemedi (1 aday test edildi)."
   }
 ]

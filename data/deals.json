@@ -281,7 +281,7 @@
     "category": "general",
     "image_url": "assets/products/logitech_mk470_slim_combo_902ad723.webp",
     "is_expired": true,
-    "expired_reason": "Stok Tükendi",
+    "expired_reason": "İndirim Bitti",
     "date_added": "02.12.2026 15:05"
   },
   {
@@ -565,8 +565,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/jbl_tune_530bt_e1df5181.webp",
-    "is_expired": true,
-    "expired_reason": "Stok Tükendi",
+    "is_expired": false,
+    "expired_reason": "",
     "date_added": "28.11.2026 15:05"
   },
   {
@@ -889,7 +889,7 @@
     "category": "general",
     "image_url": "assets/products/jbl_charge6__bluetooth_ho_581b9cfe.webp",
     "is_expired": true,
-    "expired_reason": "Stok Tükendi",
+    "expired_reason": "İndirim Bitti",
     "date_added": "24.11.2026 15:05"
   },
   {
@@ -945,8 +945,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/logitech_g_g402_hyperion__441cb705.webp",
-    "is_expired": true,
-    "expired_reason": "Stok Tükendi",
+    "is_expired": false,
+    "expired_reason": "",
     "date_added": "23.11.2026 18:15"
   },
   {
@@ -1097,8 +1097,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/msi_forge_gm300_siyah_kab_c8803148.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "Stok Tükendi",
     "date_added": "22.11.2026 15:05"
   },
   {
@@ -1345,7 +1345,7 @@
     "category": "gaming",
     "image_url": "assets/products/logitech_g_g213_rgb_kablo_2189454b.webp",
     "is_expired": true,
-    "expired_reason": "Stok Tükendi",
+    "expired_reason": "İndirim Bitti",
     "date_added": "20.11.2026 11:40"
   },
   {
@@ -1363,8 +1363,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/polislime_airpods_pro___a_7529327f.webp",
-    "is_expired": false,
-    "expired_reason": "",
+    "is_expired": true,
+    "expired_reason": "Stok Tükendi",
     "date_added": "20.11.2026 11:09"
   },
   {
@@ -1515,8 +1515,8 @@
     "coupon_info": "",
     "category": "general",
     "image_url": "assets/products/steelseries_arctis_nova_1_ed2f8264.webp",
-    "is_expired": true,
-    "expired_reason": "İndirim Bitti",
+    "is_expired": false,
+    "expired_reason": "",
     "date_added": "18.11.2026 18:08"
   },
   {

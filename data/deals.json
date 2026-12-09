@@ -1,5 +1,24 @@
 [
   {
+    "id": "deal_1796816065_100",
+    "deal_code": "#299",
+    "title": "Logitech G G502 X Kablolu Oyun Mou",
+    "old_price": "",
+    "new_price": "2.758,99 TL",
+    "discount_pct": "🔥 #1 ÇOK SATAN",
+    "store_name": "Amazon TR",
+    "store_url": "https://www.amazon.com.tr/dp/B07W6JNFYQ?tag=flasfirsat04-21",
+    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
+    "net_cost": "",
+    "installment": "Peşin Fiyatına 3 Taksit x 920 TL",
+    "coupon_info": "",
+    "category": "general",
+    "image_url": "assets/products/logitech_g_g502_x_kablolu_637fb721.webp",
+    "is_expired": false,
+    "expired_reason": "",
+    "date_added": "09.12.2026 11:34"
+  },
+  {
     "id": "deal_1796814353_100",
     "deal_code": "#298",
     "title": "Razer Basilisk V3",
@@ -1879,24 +1898,5 @@
     "is_expired": true,
     "expired_reason": "İndirim Bitti",
     "date_added": "15.11.2026 18:02"
-  },
-  {
-    "id": "deal_1794758893_90",
-    "deal_code": "#199",
-    "title": "Anker Soundcore V20i Bluetooth Kul",
-    "old_price": "2.399 TL",
-    "new_price": "1.699 TL",
-    "discount_pct": "-29%",
-    "store_name": "Amazon TR",
-    "store_url": "https://www.amazon.com.tr/dp/B0D2XRXNGY?tag=flasfirsat04-21",
-    "bank_campaign": "Prime ile Hızlı & Ücretsiz Kargo",
-    "net_cost": "",
-    "installment": "Peşin Fiyatına 3 Taksit x 566 TL",
-    "coupon_info": "",
-    "category": "general",
-    "image_url": "assets/products/anker_soundcore_v20i_blue_933e952b.webp",
-    "is_expired": true,
-    "expired_reason": "Stok Tükendi",
-    "date_added": "15.11.2026 16:08"
   }
 ]
